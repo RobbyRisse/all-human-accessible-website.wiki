@@ -9,7 +9,9 @@ Hier kwam het volgende uit:
 Goede uitkomsten: 
 1. "Background and foreground colors have a sufficient contrast ratio" dit betekent dat het kleur-contrast tussen achtergrond en voorgrond kleuren goed genoeg is om de website toegankelijk en leesbaar te maken voor mensen die bijvoorbeeld slechtziend of kleurenblind zijn. 
 2. "Document has a <title> element"  De titel geeft gebruikers een overzicht van de pagina, en zoekmachinegebruikers krijgen daardoor een zoek suggestie van een pagina relevant is voor hun zoekopdracht.
-3. "List items (<li>) are contained within <ul>, <ol> or <menu> parent elements" Om gebruikers goed te laten werken met lijsten, moet je de lijstitems,  plaatsen in een soort 'doos' met een label, zoals een ongeordende lijst (<ul>), een geordende lijst (<ol>) of een lijst met menu-items (<menu>). Dit helpt gebruikers van schermlezers om te begrijpen dat de items bij elkaar horen.
+
+3. "List items < li > are contained within < ul >, < ol > or < menu > parent elements" Om gebruikers goed te laten werken met lijsten, moet je de lijstitems,  plaatsen in een soort 'doos' met een label, zoals een ongeordende lijst < ul >, een geordende lijst < ol > of een lijst met menu-items 
+< menu >. Dit helpt gebruikers van schermlezers om te begrijpen dat de items bij elkaar horen.
 
 Slechte uitkomsten: 
 1. "button, link, and menuitem elements have accessible names" Als een element geen duidelijke naam heeft voor schermlezers, wordt het door deze lezers aangekondigd met een willekeurige naam, waardoor het onbruikbaar wordt voor mensen die afhankelijk zijn van schermlezers. Dit betekent dat als je bijvoorbeeld een knop op een website hebt zonder een beschrijvende naam, een schermlezer deze knop gewoon "knop" noemt, wat verwarrend kan zijn voor gebruikers met een visuele beperking omdat ze niet weten wat de knop doet. Het is dus belangrijk om elk element op een webpagina een duidelijke, betekenisvolle naam te geven.
